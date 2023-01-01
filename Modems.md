@@ -1,3 +1,5 @@
+`mm_manager` requires carrier detect functionality in the serial modem, so please make sure you are using a serial cable with all modem control signals wired.
+
 ## Lenovo 56K USB Modem
 Model Name: RD02-D400
 
