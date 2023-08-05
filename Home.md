@@ -1,3 +1,4 @@
-Welcome to the mm_manager wiki!
+# Modems
+## [Supported Modems](supported-modems) - These modems have been tested to work with `mm_manager`.
 
-# [Modems](https://github.com/hharte/mm_manager/wiki/Modems)
+## [Unsupported Modems](unsupported-modems) - These modems do not currently work with `mm_manager`.
