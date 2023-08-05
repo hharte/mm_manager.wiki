@@ -1,6 +1,7 @@
+# Supported Modems
+
 _Note: `mm_manager` requires carrier detect functionality in the serial modem, so please make sure you are using a serial cable with all modem control signals wired._
 
-# Supported Modems
 ## [Lenovo 56K USB Modem](https://support.lenovo.com/us/en/solutions/pd003647)
 This is the default modem supported by `mm_manager` if no init string is provided on the command line.
 
@@ -74,23 +75,3 @@ Rederence Manual: [Courier 56K Business Modem: User Guide](https://support.usr.c
 ## Zoom [3095 56K USB Modem](https://www.amazon.com/gp/product/B001FCIOSW)
 
 Same as [Lenovo 56K USB Modem](#lenovo-56k-usb-modem)
-
-# Unsupported Modems
-The following modems are currently unsupported by `mm_manager`.  If you figure out how to make these work, please let me know by [filing an issue](https://github.com/hharte/mm_manager/issues/new).
-
-## Apple MA034 USB Modem
-
-Motorola SM95-based.  Windows driver loads but COM port is not accessible.
-
-## [StarTech USB56KEM3](https://www.startech.com/en-us/networking-io/usb56kem3)
-
-Softmodem (Windows only)
-
-Chipset: LSI SoftModem Version 2.2.104
-
-Driver loads but Millennium terminal cannot recognize the carrier from this modem.
-
-## [US Robotics 5639](https://www.usr.com/en-support/product/?prod=5639)
-
-Same as [StarTech USB56KEM3](#startech-usb56kem3)
-
