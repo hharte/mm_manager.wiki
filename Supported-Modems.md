@@ -20,6 +20,30 @@ Manual: [multi_modem_ii_mt5600bl.pdf](https://www.manualslib.com/download/108534
 
 Init string: `ATE=1 S0=1 S7=3 &D2 B1 +MS=69,0,1200,1200`
 
+## [MultiTech MT5656ZDX](https://www.multitech.com/models/93571550LF)
+
+Version:
+
+MT5656ZDX
+
+ACF3_V2.000E-V90_P21_FSH
+
+C2FAX Patch - V0.04C
+
+Manual: [AT Commands,Voice Commands, S-Registers, and Result Codes](https://www.multitech.com/documents/publications/manuals/s000273g.pdf)
+
+Init string: `ATE=1 S0=1 S7=3 &D2 +MS=B212`
+
+## [MultiTech MT9234ZBA](https://www.multitech.com/models/93536711LF)
+
+Version:
+
+Agere OCM V.92 MT9234ZBAV Serial Data/Fax/Voice Modem Version 1.02i
+
+Manual: [MultiModem® & SocketModem® MT9234 Series AT Commands Reference Guide](https://www.multitech.com/documents/publications/manuals/s000434.pdf)
+
+Init string: `ATE1 M0 B1 S0=1 &D2 S7=35 +MS=BELL212A`
+
 ## [Protel UPMS1200 v3.7](https://gov.fccid.io/F2LUPMS1200)
 Init string `ATE1 S0=1 S7=3 &D2 B1 M0`
 
